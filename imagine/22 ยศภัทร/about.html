@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประวัติส่วนตัว | ยศภัทร บุษราคำ - Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:{50:'#eef2f8',100:'#dce4f0',600:'#1f4177',800:'#14305c',900:'#0d2142'},gold:'#e3b448'},fontFamily:{sans:['Sarabun','sans-serif'],serif:['"Noto Serif Thai"','serif']}}}}</script>
+<style>
+.nav-link{padding:.35rem .1rem;border-bottom:2px solid transparent;color:#dce4f0;transition:color .15s}
+.nav-link:hover{color:#fff}.nav-link.active{color:#e3b448;border-color:#e3b448}
+:focus-visible{outline:2px solid #e3b448;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>
+/* ถ้ารูปจาก Unsplash โหลดไม่ได้ จะแสดงภาพสำรองแทน (ไม่มีรูปแตก) */
+document.addEventListener('error',function(e){var t=e.target;if(t.tagName==='IMG'&&!t.dataset.fb){t.dataset.fb=1;t.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23dce4f0'/><text x='50%' y='50%' fill='%2314305c' font-size='28' text-anchor='middle' font-family='sans-serif'>รูปตัวอย่าง</text></svg>"}},true);
+</script>
+</head>
+<body class="bg-navy-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+<header class="bg-navy-900 sticky top-0 z-40 shadow">
+ <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif text-white text-lg">ยศภัทร บุษราคำ</a>
+  <nav class="hidden md:flex gap-7 ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="nav-link ">หน้าแรก</a><a href="about.html" class="nav-link active" aria-current="page">ประวัติ</a><a href="projects.html" class="nav-link ">ผลงาน</a><a href="activities.html" class="nav-link ">กิจกรรม</a><a href="contact.html" class="nav-link ">ติดต่อ</a></nav>
+  <button id="menuBtn" class="md:hidden text-white p-2 ml-auto" aria-label="เปิดเมนู" aria-expanded="false">
+   <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ </div>
+ <nav id="mobileNav" class="hidden md:hidden flex-col gap-3 px-5 pb-4" aria-label="เมนูมือถือ"><a href="index.html" class="nav-link ">หน้าแรก</a><a href="about.html" class="nav-link active" aria-current="page">ประวัติ</a><a href="projects.html" class="nav-link ">ผลงาน</a><a href="activities.html" class="nav-link ">กิจกรรม</a><a href="contact.html" class="nav-link ">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12 grid md:grid-cols-5 gap-10">
+ <div class="md:col-span-2">
+  <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนหรือรูปถ่ายของคุณ: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" loading="lazy" class="aspect-square w-full object-cover rounded-lg" >
+ </div>
+ <div class="md:col-span-3">
+  <h1 class="font-serif text-3xl text-navy-900">ประวัติส่วนตัว</h1>
+  <p class="mt-4">ยศภัทร บุษราคำ อายุ 17 ปี เติบโตในกรุงเทพฯ ชอบสังเกตปัญหาใกล้ตัวและหาวิธีแก้ด้วยเทคโนโลยี เริ่มเขียนโปรแกรมตั้งแต่ ม.2 และเป็นประธานชมรมหุ่นยนต์ในปีการศึกษาปัจจุบัน</p>
+  <h2 class="font-serif text-xl text-navy-900 mt-8">ข้อมูลการศึกษา</h2>
+  <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2">
+   <dt class="font-semibold">โรงเรียน</dt><dd>เตรียมอุดมศึกษา</dd>
+   <dt class="font-semibold">แผนการเรียน</dt><dd>วิทย์-คณิต</dd>
+   <dt class="font-semibold">GPAX</dt><dd>3.85 (ตัวอย่าง: เปลี่ยนเป็นเกรดจริง)</dd>
+   <dt class="font-semibold">เป้าหมาย</dt><dd>วิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</dd>
+  </dl>
+ </div>
+</section>
+<section class="max-w-4xl mx-auto px-5 mt-14">
+ <h2 class="font-serif text-2xl text-navy-900">Statement of Purpose</h2>
+ <div class="mt-4 bg-white border-l-4 border-gold p-6 space-y-3">
+  <p>ผมเห็นปัญหาฝุ่น PM2.5 ที่กระทบเพื่อนและครอบครัวทุกปี จึงเริ่มเก็บข้อมูลและสร้างแบบจำลองเพื่อหาคำตอบ ประสบการณ์นี้ทำให้ผมเชื่อว่าวิศวกรรมคอมพิวเตอร์ช่วยให้ข้อมูลกลายเป็นการตัดสินใจที่ใช้ได้จริง</p>
+  <p>ผมต้องการเรียนรู้พื้นฐานด้านอัลกอริทึม ระบบฝังตัว และวิทยาการข้อมูล เพื่อพัฒนาเครื่องมือที่ชุมชนใช้ได้ และตั้งใจนำความรู้กลับมาช่วยโรงเรียนในพื้นที่ห่างไกลต่อไป</p>
+ </div>
+</section>
+<section class="max-w-6xl mx-auto px-5 mt-14">
+ <h2 class="font-serif text-2xl text-navy-900">ทักษะความสามารถ</h2>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-5"><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">💻</span><div><h3 class="font-semibold text-navy-900">การเขียนโปรแกรม</h3><p class="text-sm text-slate-600">Python, JavaScript, HTML/CSS</p></div></div><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">📊</span><div><h3 class="font-semibold text-navy-900">วิเคราะห์ข้อมูล</h3><p class="text-sm text-slate-600">Excel, Pandas, การทำกราฟ</p></div></div><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">🔬</span><div><h3 class="font-semibold text-navy-900">วิจัยและทดลอง</h3><p class="text-sm text-slate-600">ออกแบบการทดลอง เขียนรายงาน</p></div></div><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">🎤</span><div><h3 class="font-semibold text-navy-900">การนำเสนอ</h3><p class="text-sm text-slate-600">พูดต่อหน้าชุมชนและเวทีประกวด</p></div></div><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">🤝</span><div><h3 class="font-semibold text-navy-900">ทำงานเป็นทีม</h3><p class="text-sm text-slate-600">หัวหน้าฝ่ายและผู้ประสานงานกิจกรรม</p></div></div><div class="bg-white border border-navy-100 rounded-lg p-4 flex gap-3"><span class="text-2xl" aria-hidden="true">🌐</span><div><h3 class="font-semibold text-navy-900">ภาษาอังกฤษ</h3><p class="text-sm text-slate-600">IELTS 6.5 (ตัวอย่าง)</p></div></div></div>
+</section>
+</main>
+<footer class="bg-navy-900 text-navy-100 mt-16">
+ <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row gap-3 justify-between text-sm">
+  <p>© 2026 ยศภัทร บุษราคำ · โรงเรียนเตรียมอุดมศึกษา</p>
+  <p>Portfolio สำหรับยื่นสมัคร TCAS รอบที่ 1</p>
+ </div>
+</footer>
+<script>
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('hidden');mn.classList.toggle('flex',!o);mb.setAttribute('aria-expanded',String(!o))});
+
+</script>
+</body>
+</html>

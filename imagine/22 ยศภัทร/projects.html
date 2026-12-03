@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานและโครงงาน | ยศภัทร บุษราคำ - Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:{50:'#eef2f8',100:'#dce4f0',600:'#1f4177',800:'#14305c',900:'#0d2142'},gold:'#e3b448'},fontFamily:{sans:['Sarabun','sans-serif'],serif:['"Noto Serif Thai"','serif']}}}}</script>
+<style>
+.nav-link{padding:.35rem .1rem;border-bottom:2px solid transparent;color:#dce4f0;transition:color .15s}
+.nav-link:hover{color:#fff}.nav-link.active{color:#e3b448;border-color:#e3b448}
+:focus-visible{outline:2px solid #e3b448;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>
+/* ถ้ารูปจาก Unsplash โหลดไม่ได้ จะแสดงภาพสำรองแทน (ไม่มีรูปแตก) */
+document.addEventListener('error',function(e){var t=e.target;if(t.tagName==='IMG'&&!t.dataset.fb){t.dataset.fb=1;t.src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23dce4f0'/><text x='50%' y='50%' fill='%2314305c' font-size='28' text-anchor='middle' font-family='sans-serif'>รูปตัวอย่าง</text></svg>"}},true);
+</script>
+</head>
+<body class="bg-navy-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+<header class="bg-navy-900 sticky top-0 z-40 shadow">
+ <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif text-white text-lg">ยศภัทร บุษราคำ</a>
+  <nav class="hidden md:flex gap-7 ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="nav-link ">หน้าแรก</a><a href="about.html" class="nav-link ">ประวัติ</a><a href="projects.html" class="nav-link active" aria-current="page">ผลงาน</a><a href="activities.html" class="nav-link ">กิจกรรม</a><a href="contact.html" class="nav-link ">ติดต่อ</a></nav>
+  <button id="menuBtn" class="md:hidden text-white p-2 ml-auto" aria-label="เปิดเมนู" aria-expanded="false">
+   <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ </div>
+ <nav id="mobileNav" class="hidden md:hidden flex-col gap-3 px-5 pb-4" aria-label="เมนูมือถือ"><a href="index.html" class="nav-link ">หน้าแรก</a><a href="about.html" class="nav-link ">ประวัติ</a><a href="projects.html" class="nav-link active" aria-current="page">ผลงาน</a><a href="activities.html" class="nav-link ">กิจกรรม</a><a href="contact.html" class="nav-link ">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-12">
+ <h1 class="font-serif text-3xl text-navy-900">ผลงานและโครงงาน</h1>
+ <div class="flex flex-wrap gap-2 mt-5" role="group" aria-label="กรองหมวดหมู่">
+  <button class="flt px-4 py-2 rounded-full border border-navy-600 bg-navy-800 text-white" data-f="ทั้งหมด">ทั้งหมด</button>
+  <button class="flt px-4 py-2 rounded-full border border-navy-600 text-navy-800" data-f="วิชาการ">วิชาการ</button>
+  <button class="flt px-4 py-2 rounded-full border border-navy-600 text-navy-800" data-f="กิจกรรม/สร้างสรรค์">กิจกรรม/สร้างสรรค์</button>
+ </div>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6"><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="วิชาการ" data-title="โครงงานวิทยาศาสตร์: การกรองน้ำด้วยถ่านกัมมันต์" data-desc="ศึกษาประสิทธิภาพการกรองน้ำจากเปลือกมะพร้าว ทดลองวัดค่า pH และความขุ่นก่อน-หลังกรอง ได้รับรางวัลชนะเลิศระดับโรงเรียน" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 1: images/project-1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์: การกรองน้ำด้วยถ่านกัมมันต์" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">วิชาการ</p><h3 class="font-serif text-navy-900 mt-1">โครงงานวิทยาศาสตร์: การกรองน้ำด้วยถ่านกัมมันต์</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="วิชาการ" data-title="แบบจำลองข้อมูล PM2.5 ในกรุงเทพฯ" data-desc="วิเคราะห์ข้อมูลฝุ่นย้อนหลัง 2 ปีด้วย Python และนำเสนอผลเป็นกราฟเพื่อเสนอแนวทางลดฝุ่นในโรงเรียน" data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 2: images/project-2.jpg -->
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="แบบจำลองข้อมูล PM2.5 ในกรุงเทพฯ" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">วิชาการ</p><h3 class="font-serif text-navy-900 mt-1">แบบจำลองข้อมูล PM2.5 ในกรุงเทพฯ</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="วิชาการ" data-title="บทความวิชาการ: เศรษฐกิจพอเพียงกับชุมชน" data-desc="สัมภาษณ์ผู้ประกอบการชุมชน 5 แห่ง สรุปผลเป็นรายงานเชิงวิชาการความยาว 20 หน้า" data-img="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 3: images/project-3.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="บทความวิชาการ: เศรษฐกิจพอเพียงกับชุมชน" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">วิชาการ</p><h3 class="font-serif text-navy-900 mt-1">บทความวิชาการ: เศรษฐกิจพอเพียงกับชุมชน</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์" data-title="แอปพลิเคชันจัดการงานชมรมหุ่นยนต์" data-desc="ออกแบบ UI และเขียนโค้ดแอปบันทึกการประชุมและตารางซ้อมของชมรม ใช้งานจริงโดยสมาชิก 40 คน" data-img="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 4: images/project-4.jpg -->
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันจัดการงานชมรมหุ่นยนต์" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">กิจกรรม/สร้างสรรค์</p><h3 class="font-serif text-navy-900 mt-1">แอปพลิเคชันจัดการงานชมรมหุ่นยนต์</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์" data-title="สารคดีสั้น: ตลาดน้ำที่กำลังเลือนหาย" data-desc="ถ่ายทำ ตัดต่อ และเขียนบท สารคดีความยาว 8 นาที ฉายในงานนิทรรศการวันวิชาการ" data-img="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 5: images/project-5.jpg -->
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="สารคดีสั้น: ตลาดน้ำที่กำลังเลือนหาย" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">กิจกรรม/สร้างสรรค์</p><h3 class="font-serif text-navy-900 mt-1">สารคดีสั้น: ตลาดน้ำที่กำลังเลือนหาย</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article><article class="proj bg-white rounded-lg overflow-hidden border border-navy-100 flex flex-col" data-cat="กิจกรรม/สร้างสรรค์" data-title="ค่ายอาสาสร้างห้องสมุดให้โรงเรียนบนดอย" data-desc="เป็นหัวหน้าฝ่ายออกแบบ วางผังห้องสมุดและระดมหนังสือบริจาคกว่า 600 เล่ม" data-img="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1400&q=80">
+<!-- เปลี่ยนเป็นหน้าปกผลงานชิ้นที่ 6: images/project-6.jpg -->
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="ค่ายอาสาสร้างห้องสมุดให้โรงเรียนบนดอย" loading="lazy" class="aspect-video w-full object-cover" >
+<div class="p-4 flex flex-col flex-1"><p class="text-sm text-navy-600">กิจกรรม/สร้างสรรค์</p><h3 class="font-serif text-navy-900 mt-1">ค่ายอาสาสร้างห้องสมุดให้โรงเรียนบนดอย</h3>
+<button class="open mt-auto pt-4 text-left font-semibold text-navy-600 hover:underline">ดูรายละเอียด</button></div></article></div>
+</section>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+ <div class="bg-white rounded-lg max-w-3xl w-full max-h-[90vh] overflow-auto">
+  <!-- รูปใหญ่ใน Modal จะดึงมาจากรูปหน้าปกของการ์ดนั้นๆ โดยอัตโนมัติ (แก้ที่การ์ดเพียงที่เดียว) -->
+  <img id="mImg" src="" alt="" class="aspect-video w-full object-cover">
+  <div class="p-6"><p id="mCat" class="text-sm text-navy-600"></p><h2 id="mTitle" class="font-serif text-2xl text-navy-900 mt-1"></h2><p id="mDesc" class="mt-3"></p>
+  <button id="mClose" class="mt-6 bg-navy-800 text-white px-5 py-2 rounded-md hover:bg-navy-900">ปิด</button></div>
+ </div>
+</div>
+</main>
+<footer class="bg-navy-900 text-navy-100 mt-16">
+ <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row gap-3 justify-between text-sm">
+  <p>© 2026 ยศภัทร บุษราคำ · โรงเรียนเตรียมอุดมศึกษา</p>
+  <p>Portfolio สำหรับยื่นสมัคร TCAS รอบที่ 1</p>
+ </div>
+</footer>
+<script>
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('hidden');mn.classList.toggle('flex',!o);mb.setAttribute('aria-expanded',String(!o))});
+
+const projs=[...document.querySelectorAll('.proj')],modal=document.getElementById('modal');
+document.querySelectorAll('.flt').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.flt').forEach(x=>{x.classList.remove('bg-navy-800','text-white');x.classList.add('text-navy-800')});
+ b.classList.add('bg-navy-800','text-white');b.classList.remove('text-navy-800');
+ projs.forEach(p=>p.classList.toggle('hidden',b.dataset.f!=='ทั้งหมด'&&p.dataset.cat!==b.dataset.f));
+}));
+projs.forEach(p=>p.querySelector('.open').addEventListener('click',()=>{
+ const i=document.getElementById('mImg');i.src=p.querySelector('img').src.replace('w=800','w=1400');i.alt=p.dataset.title;
+ mTitle.textContent=p.dataset.title;mCat.textContent=p.dataset.cat;mDesc.textContent=p.dataset.desc;
+ modal.classList.replace('hidden','flex');mClose.focus();
+}));
+const close=()=>modal.classList.replace('flex','hidden');
+mClose.addEventListener('click',close);modal.addEventListener('click',e=>{if(e.target===modal)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+</script>
+</body>
+</html>
